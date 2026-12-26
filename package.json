@@ -1,0 +1,26 @@
+{
+  "name": "logseq-magic-book",
+  "version": "1.0.0",
+  "description": "A pixel grimoire for Logseq DB: old dark fantasy games on a terminal at night, an aged manual by day.",
+  "license": "GPL-3.0-or-later",
+  "keywords": ["logseq", "logseq-theme", "theme", "dark-theme", "light-theme", "pixel-art", "blackletter"],
+  "logseq": {
+    "id": "logseq-magic-book",
+    "title": "Magic Book",
+    "icon": "./icon.png",
+    "themes": [
+      {
+        "name": "Magic Book Dark",
+        "url": "./magic_book.css",
+        "description": "Terminal green, gold and blood on black",
+        "mode": "dark"
+      },
+      {
+        "name": "Magic Book Light",
+        "url": "./magic_book.css",
+        "description": "Ink and pigments on aged paper",
+        "mode": "light"
+      }
+    ]
+  }
+}
